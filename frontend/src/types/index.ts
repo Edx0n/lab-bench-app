@@ -1,0 +1,1 @@
+export interface Experiment { id: string; title: string; hypothesis: string; durationDays: number; startDate: string; status: 'active' | 'completed'; observations: string[]; verdict: string | null; }
